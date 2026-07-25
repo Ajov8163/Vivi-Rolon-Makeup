@@ -1050,15 +1050,7 @@ Páginas de categoría: rejilla de imágenes
     justify-content: center;
 }
 
-/* Contacto */
-.contact {
-    background-color: var(--color-white);
-    min-height: 400px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--color-text-light);
-}
+
 
 /* ==========================================
    PIE DE PÁGINA
@@ -1428,8 +1420,8 @@ Móviles - hasta 480px
     }
 
     .services-footer {
-        grid-template-columns: 1fr;
-        gap: var(--spacing-md);
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
     margin: 0 ;
     display: flex;
     border-radius: 0px;
@@ -1830,7 +1822,7 @@ BANER
    background-image: url(img/baner-movil.webp);
    background-size: cover;
    background-repeat: no-repeat;
-   background-position: center -350px;
+   background-position:bottom -140px center ;
    height: 50svh;
    display: flex;
    flex-direction: column;
@@ -1854,6 +1846,29 @@ BANER
 .baner button{
     width: 60%;
 }
+
+/* --------------------------------------
+FOOTER
+----------------------------------------- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
