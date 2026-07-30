@@ -101,7 +101,6 @@ section {
   font-size: 24px;
   color: var(--color-primary);
   font-weight: 600;
-  /* letter-spacing: 2px; */
 }
 
 .logo-subtitle {
@@ -1048,6 +1047,69 @@ Páginas de categoría: rejilla de imágenes
   letter-spacing: 0.5px;
 }
 
+.map-card {
+  max-width: 860px;
+  margin: var(--spacing-xl) auto var(--spacing-lg);
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  background: var(--color-white);
+  border: 1px solid rgba(193, 130, 124, 0.18);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 16px 38px rgba(92, 56, 51, 0.12);
+}
+
+.map-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: 22px 26px;
+}
+
+.map-card-eyebrow {
+  display: block;
+  color: var(--color-primary-dark);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  font-family: "Parisienne", cursive, "Garamond", "Georgia", serif;
+}
+
+.map-card h2 {
+  margin: 0;
+  color: var(--color-text-dark);
+  font-family: var(--font-elegant);
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 500;
+}
+
+.map-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  color: var(--color-white);
+  background: var(--color-primary);
+  border-radius: var(--border-radius-md);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+}
+
+.map-card-link:hover {
+  background: var(--color-primary-dark);
+}
+
+.map-card iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 0;
+  filter: saturate(0.82) contrast(0.96);
+}
+
 /* ==========================================
    MEDIA QUERIES - DISEÑO RESPONSIVE
    ========================================== */
@@ -1056,6 +1118,21 @@ Páginas de categoría: rejilla de imágenes
 Tablets - hasta 768px
 ------------------------------------------------*/
 @media (max-width: 768px) {
+  .map-card {
+    margin-top: var(--spacing-lg);
+    border-radius: var(--border-radius-md);
+  }
+
+  .map-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .map-card iframe {
+    height: 290px;
+  }
+
   /* Header */
   .header-container {
     flex-direction: column;
@@ -1956,6 +2033,7 @@ FOOTER
 
   footer section {
     padding: 0;
+    margin-bottom: 40px;
   }
   footer section ul {
     margin-left: 74px;
@@ -1999,6 +2077,36 @@ FOOTER
     font-size: 15px;
     align-items: center;
     text-align: left;
+  }
+
+  .map-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  padding: 22px 26px;
+}
+.map-card iframe {
+    height: 400px;
+  }
+
+  .politicas{
+    background-color: var(--color-primary);
+    border-radius: 0 0 15px 15px ;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    
+  }
+  .sub-politicas{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    align-items: center;
+  }
+  .sub-politicas span{
+    width: 1px;
+    background-color: #ffffff;
+    height: 15px;
   }
 
 
